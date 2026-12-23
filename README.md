@@ -5,7 +5,7 @@ I learn by building and breaking things: writing security tools, measuring how w
 
 - **Focus:** network security, threat detection, secure development
 -  **Goal:** DevSecOps & cloud security, AI/LLM security
--  **Exploring:** security of AI and autonomous systems (UAVs, MAVLink, adversarial ML)
+-  **Exploring:** security of AI and autonomous/Embeded systems (UAVs, MAVLink, adversarial ML)
 -  **Project advisor** at Bartın DENEYAP Technology Workshop (T3 Foundation) – mentoring 5 student teams; one reached the **TEKNOFEST 2026 Southeast – Robolig finals**
 -  Board member, Bartın University Cyber Security & Intelligent Systems Community (2024–2026)
 -  **Languages:** English, Turkish, Persian
