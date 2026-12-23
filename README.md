@@ -1,12 +1,15 @@
 # Hi, I'm Maysam Wazin 
 
 **Computer Engineering student at Bartın University** building toward a career in **DevSecOps and cloud security**.
-I like learning by building: most of what I know about security comes from tools I've written myself.
+I learn by building and breaking things: writing security tools, measuring how well they work, and fixing what doesn't.
 
-- Focus: network security, threat detection, secure development
-- Goal: DevSecOps & cloud security
-- Project advisor at Bartın DENEYAP Technology Workshop (T3 Foundation): my student team was a **TEKNOFEST 2026 Southeast – Robolig finalist**
-- Languages: English, Turkish, Persian
+- **Focus:** network security, threat detection, secure development
+-  **Goal:** DevSecOps & cloud security
+-  **Currently learning:** cloud security (AWS), AI/LLM security
+-  **Exploring:** security of AI and autonomous systems (UAVs, MAVLink, adversarial ML)
+-  **Project advisor** at Bartın DENEYAP Technology Workshop (T3 Foundation) – mentoring 5 student teams; one reached the **TEKNOFEST 2026 Southeast – Robolig finals**
+-  Board member, Bartın University Cyber Security & Intelligent Systems Community (2024–2026)
+-  **Languages:** English, Turkish, Persian
 
 ---
 
@@ -17,4 +20,6 @@ I like learning by building: most of what I know about security comes from tools
 **Systems:** Linux · Windows · TCP/IP · AWS
 **Databases:** MySQL · MongoDB
 
+## Connect
 
+[LinkedIn](https://linkedin.com/in/maysamwazin) · [TryHackMe](https://tryhackme.com/p/maysamwazin) · maysamwazin@gmail.com
